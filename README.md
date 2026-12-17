@@ -11,6 +11,12 @@ approvals and global ERC-721 permissions.
 > This repository is the English edition of the project. The analysis pipeline,
 > risk scale and evaluation harness are identical to the original version.
 
+## In the wallet
+
+A testnet example of the risk verdict shown inside MetaMask before signing. The screenshot is from the original Sepolia evaluation; the interface is in Spanish.
+
+<img src="evaluation/evidence/scenario-b/B1-limited-approval/B2-snap-insight-verdict.png" alt="MetaMask showing a low-risk verdict for a test token approval on Sepolia" width="360">
+
 ## Architecture
 
 | Id | Service | Port | Responsibility |
